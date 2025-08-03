@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cross - Магазин кросівок</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="shortcut icon" href="photo.jpg/favicon_io/favicon-16x16.png" type="image/x-icon">
+</head>
+
+<body>
+	<header>
+		<h1>Cross</h1>
+		<button class="burger" aria-label="Меню">&#9776;</button>
+		<nav>
+			<a href="#">Головна</a>
+			<a href="#">Магазин</a>
+			<a href="#">Про нас</a>
+			<a href="#">Контакти</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="products">
+			<div class="product-card">
+				<img
+					src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRc8HDmLM8y8LpDrudCzy3MfpNOf1JMTrzdC3ehf8f8VGA_cbySy8b8RcgduJ3AixM3wPOu4fLZeqF3WrX8Rakzw1z-B0rWv_6GY7aPlCKIRog_6F49yw-tdg&usqp=CAc"
+					alt="cross gas">
+				<h2>cross gas</h2>
+				<p class="desc">Найкращі кроси для активного життя. Легкі, стильні, зручні.</p>
+				<div class="price">₴2 499</div>
+				<button>Купити</button>
+			</div>
+			<div class="product-card">
+				<img
+					src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSaMK52k13svXiBGYnCjD4V8Gskb1WOQF5quneQFDSex3gY8bYtDF8nVUpgwHAp5xx_so8xDL7J0yFuJ-MuBsYdGHqBdBfs696eQXQou8IhRTYmd9ynCn_7x0uNb8mgoXnMRvcJ-YG1fA&usqp=CAc"
+					alt="cross pass">
+				<h2>cross pass</h2>
+				<p class="desc">Зручні крокси для дому та прогулянок. Водостійкі та легкі.</p>
+				<div class="price">₴1 299</div>
+				<button>Купити</button>
+			</div>
+			<div class="product-card">
+				<img
+					src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSOP7tfBuWQdBIhE9r5CStlm3mnprvTKIEcPeTW-cIVvF0q4vtr9f3aliPj2IuuUqv8o_P62OvmUSByjgTSED1EfNK6OOtd6mMUDl9yauhJPfU6ETE5Vn6oAWxUppD4MhbtGsCb7g&usqp=CAc"
+					alt="mocny gaz">
+				<h2>mocny gaz</h2>
+				<p class="desc">Найкращі кросівки у країні. Для спорту та щоденного використання.</p>
+				<div class="price">₴2 799</div>
+				<button>Купити</button>
+			</div>
+		</section>
+
+		<section class="about">
+			<img src="https://usain.ua/blog/wp-content/uploads/2025/04/sneakers-foto-5.jpg" alt="Магазин кросівок">
+			<div>
+				<h2>Найкращий магазин у всесвіті</h2>
+				<p>Ми продаємо кросівки у різних країнах. Якість, стиль та комфорт — наші головні цінності!</p>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="contacts">
+			<span>© 2025 Cross</span>
+			<span>Тел: +38 (099) 123-45-67</span>
+			<span>Email: info@cross.com</span>
+		</div>
+		<div class="social">
+			<a href="#" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"
+					width="28"></a>
+			<a href="#" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"
+					width="28"></a>
+			<a href="#" title="Telegram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram"
+					width="28"></a>
+		</div>
+	</footer>
+	<script>
+		const burger = document.querySelector('.burger');
+		const nav = document.querySelector('nav');
+		burger.addEventListener('click', () => {
+			nav.classList.toggle('active');
+		});
+	</script>
+</body>
+
+</html>
